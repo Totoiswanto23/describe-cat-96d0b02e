@@ -1,5 +1,7 @@
 // Describe Your Cat in One Line — one line about a cat, written to /output/entry.txt.
 // The line is the whole entry: a single line, under 200 characters.
+// It has to carry the whole cat in one exact detail: the 4 a.m. ritual,
+// the chest-park, the face-yowl, and the warm laptop that is no longer mine.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
